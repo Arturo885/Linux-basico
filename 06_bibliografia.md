@@ -38,6 +38,17 @@ Recopilación de documentación oficial y recursos técnicos de referencia utili
   <https://www.openssh.com/manual.html>
 - **systemd Documentation (`freedesktop.org`):** Referencia de `systemctl`, unidades de servicio y `journalctl`.  
   <https://systemd.io/>
+- **NetworkManager Documentation (`nmcli` y `nmtui`):** Guía oficial de configuración de interfaces de red, DNS y perfiles de conexión en Debian y Rocky Linux.  
+  <https://networkmanager.dev/docs/api/latest/>
+- **iproute2 (`ip`, `ss`) — Linux Foundation:** Referencia de utilidades modernas de red, enrutamiento y sockets en Linux.  
+  <https://wiki.linuxfoundation.org/networking/iproute2>
+- **DNF & RPM Package Manager Documentation:** Documentación oficial de gestión de paquetes, repositorios y consultas RPM en sistemas RHEL/Rocky Linux.  
+  <https://dnf.readthedocs.io/>  
+  <https://rpm-software-management.github.io/>
+- **EPEL (Extra Packages for Enterprise Linux — Fedora Project):** Repositorio oficial de paquetes adicionales para Enterprise Linux y Rocky Linux.  
+  <https://docs.fedoraproject.org/en-US/epel/>
+- **e2fsprogs & ext4 (`mkfs.ext4`, `e2fsck`, `fstab`):** Documentación del sistema de ficheros ext4 y herramientas de administración de volúmenes.  
+  <https://e2fsprogs.sourceforge.net/>
 - **Brave Browser on Linux:** Instrucciones oficiales de instalación de repositorios para Debian/Ubuntu y RHEL/Rocky Linux.  
   <https://brave.com/linux/>
 
