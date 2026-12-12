@@ -1,0 +1,24 @@
+# Imágenes ISO y discos/appliances de máquinas virtuales
+*.iso
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+*.vbox
+*.vbox-prev
+
+# Apuntes locales en PDF del módulo
+APUNTES/
+
+# Archivos temporales, copias de seguridad y editores
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.vscode/
+
+# Metadatos del sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store

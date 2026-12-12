@@ -1,0 +1,15 @@
+2026-11-16 08:15:10 INFO Servidor iniciado
+2026-11-16 08:20:35 INFO Usuario ana conectado
+2026-11-16 08:25:42 WARNING Espacio en disco bajo
+2026-11-16 08:30:18 ERROR Error de conexion SSH
+2026-11-16 08:35:55 INFO Usuario pedro conectado
+2026-11-16 08:40:12 ERROR Error de autenticacion
+2026-11-16 08:45:30 WARNING Memoria disponible baja
+2026-11-16 08:50:48 INFO Copia de seguridad completada
+2026-11-16 09:00:15 ERROR Error de conexion SSH
+2026-11-16 09:05:22 INFO Usuario ana desconectado
+2026-11-16 09:10:40 WARNING Espacio en disco bajo
+2026-11-16 09:15:05 ERROR Servicio web detenido
+2026-11-16 09:20:18 INFO Servicio web reiniciado
+2026-11-16 09:25:33 ERROR Error de autenticacion
+2026-11-16 09:30:00 INFO Sistema funcionando correctamente
